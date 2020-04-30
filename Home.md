@@ -1,6 +1,6 @@
 Welcome to the kotlin-logging.github.io wiki!
 
-# Install
+##Install
 
 
-# Usage
+##Usage
