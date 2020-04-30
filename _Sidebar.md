@@ -1,5 +1,5 @@
-# 1. Home
+[home](https://github.com/kail2016/kotlin-logging.github.io/wiki#install)
 
-# 2. install## 
+install
 
-# 3. Usage
+Usage(https://github.com/kail2016/kotlin-logging.github.io/wiki#Usage)
