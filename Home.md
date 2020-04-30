@@ -1,7 +1,7 @@
 Welcome to the kotlin-logging.github.io wiki!
 
 ## Install
-   - Maven
+   - Maven  
       text text
    - Gradle  
     `void main(){
