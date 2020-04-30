@@ -1,9 +1,9 @@
 Welcome to the kotlin-logging.github.io wiki!
 
 ## Install
-   - Maven  
+  ### Maven  
       This is a config for maven! to do 
-   - Gradle  
+ ### Gradle  
     `void main(){
       print("hello world ");
     }`
